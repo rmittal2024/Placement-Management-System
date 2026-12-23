@@ -1,0 +1,15 @@
+<% String ctx = request.getContextPath(); User navUser = (User) session.getAttribute("user"); %>
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Placement Portal</title>
+<link rel="stylesheet" href="<%=ctx%>/css/style.css"></head>
+<body>
+<div class="nav"><b>Placement Portal</b>
+  <span><% if (navUser != null) { %><%=WebUtil.esc(navUser.getName())%> (<%=navUser.getRole()%>)
+  &nbsp;<a href="<%=ctx%>/logout">Logout</a><% } %></span></div>
+<div class="container">
+<%
+  String flashMsg = (String) session.getAttribute("flashMsg");
+  String flashErr = (String) session.getAttribute("flashErr");
+  if (flashMsg != null) { %><div class="ok"><%=WebUtil.esc(flashMsg)%></div><% session.removeAttribute("flashMsg"); }
+  if (flashErr != null) { %><div class="err"><%=WebUtil.esc(flashErr)%></div><% session.removeAttribute("flashErr"); }
+%>

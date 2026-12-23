@@ -1,0 +1,17 @@
+body{font-family:Arial,sans-serif;margin:0;background:#f4f6f8;color:#222}
+.nav{background:#1f3a5f;color:#fff;padding:12px 24px;display:flex;justify-content:space-between}
+.nav a{color:#ffd166}
+.container{max-width:1000px;margin:24px auto;padding:0 16px}
+.card{background:#fff;padding:16px;border-radius:6px;box-shadow:0 1px 3px #0002;margin-bottom:16px}
+label{display:block;margin-top:10px;font-weight:bold}
+input,select,textarea{width:100%;padding:8px;margin-top:4px;box-sizing:border-box}
+button{background:#1f3a5f;color:#fff;border:0;padding:8px 14px;border-radius:4px;cursor:pointer;margin-top:10px}
+table{width:100%;border-collapse:collapse;background:#fff}
+th,td{padding:8px;border-bottom:1px solid #ddd;text-align:left;font-size:14px}
+th{background:#e8edf3}
+td form{margin:0;display:inline}td button{margin:0}
+.ok{background:#d4edda;padding:10px;border-radius:4px;margin-bottom:12px}
+.err{background:#f8d7da;padding:10px;border-radius:4px;margin-bottom:12px}
+.inline{display:flex;gap:8px}.inline input,.inline select{width:auto;flex:1}
+.stats{display:flex;gap:12px;flex-wrap:wrap}.stat{background:#fff;padding:14px 20px;border-radius:6px;box-shadow:0 1px 3px #0002;text-align:center}
+.stat b{display:block;font-size:24px}
